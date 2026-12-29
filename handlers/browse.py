@@ -19,7 +19,7 @@ async def show_category(call: CallbackQuery):
         return
     user_id = call.from_user.id
     lang = await get_lang(user_id)
-    cuisine = await queries.get_cuisine(user_id) or "any"
+    cuisine=await queries.get_cuisine(user_id) or "any"
     shown_key = f"{cuisine}:{category}" 
     seen = await queries.get_shown(user_id, shown_key) 
 
