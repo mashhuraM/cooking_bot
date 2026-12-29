@@ -1,0 +1,8 @@
+[
+  {
+    "id": "menemen",
+    "minutes": 20,
+    "products": ["egg", "tomato", "pepper", "onion"],
+    "name": {"ru": "Менемен", "tg": "Менемен", "uz": "Menemen", "en": "Menemen"}
+  }
+]

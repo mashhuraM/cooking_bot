@@ -1,0 +1,11 @@
+{
+  "egg": {"ru": "яйца", "tg": "тухм", "uz": "tuxum", "en": "eggs", "other": ["яйцо", "egg"]},
+  "potato": {"ru": "картошка", "tg": "картошка", "uz": "kartoshka", "en": "potatoes", "other": ["картофель", "potato"]},
+  "onion": {"ru": "лук", "tg": "пиёз", "uz": "piyoz", "en": "onion", "other": ["onions"]},
+  "tomato": {"ru": "помидоры", "tg": "помидор", "uz": "pomidor", "en": "tomatoes", "other": ["томаты", "tomato"]},
+  "pepper": {"ru": "болгарский перец", "tg": "қаламфури ширин", "uz": "bulgʻor qalampiri", "en": "bell pepper", "other": ["перец"]},
+  "rice": {"ru": "рис", "tg": "биринҷ", "uz": "guruch", "en": "rice", "other": []},
+  "carrot": {"ru": "морковь", "tg": "сабзӣ", "uz": "sabzi", "en": "carrots", "other": ["морковка", "сабзи", "carrot"]},
+  "beef": {"ru": "говядина", "tg": "гӯшти гов", "uz": "mol goʻshti", "en": "beef", "other": ["мясо", "гӯшт", "goʻsht", "meat"]},
+  "garlic": {"ru": "чеснок", "tg": "сирпиёз", "uz": "sarimsoq", "en": "garlic", "other": []}
+}

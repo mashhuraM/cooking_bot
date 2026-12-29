@@ -1,0 +1,14 @@
+[
+  {
+    "id": "fried_potato",
+    "minutes": 30,
+    "products": ["potato", "onion"],
+    "name": {"ru": "Жареная картошка с луком", "tg": "Картошкабирён бо пиёз", "uz": "Piyozli qovurilgan kartoshka", "en": "Fried potatoes with onion"}
+  },
+  {
+    "id": "potato_omelette",
+    "minutes": 25,
+    "products": ["egg", "potato", "onion"],
+    "name": {"ru": "Омлет с картошкой", "tg": "Омлет бо картошка", "uz": "Kartoshkali omlet", "en": "Potato omelette"}
+  }
+]

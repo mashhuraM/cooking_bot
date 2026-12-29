@@ -1,0 +1,8 @@
+[
+  {
+    "id": "osh",
+    "minutes": 100,
+    "products": ["rice", "carrot", "beef", "onion", "garlic"],
+    "name": {"ru": "Плов", "tg": "Оши палов", "uz": "Osh", "en": "Pilaf (osh)"}
+  }
+]
